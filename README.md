@@ -43,7 +43,7 @@
 ### 📫 Контакты
 
 - Telegram: [@RetroFWN](https://t.me/retroFWN) / [@FoxGen](https://t.me/foxgen)
-- GitHub: [github.com/ForeverWinterNight](https://github.com/retroFWN)
+- GitHub: [github.com/retroFWN](https://github.com/retroFWN)
 
 ---
 
